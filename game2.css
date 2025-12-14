@@ -1,0 +1,50 @@
+main{
+  height: 100vh;
+  width: 100vw;  
+}
+h2{
+    height: 60px;
+    background-color: rgb(21, 21, 57);
+    color: white;
+    text-align: center;
+    line-height: 55px;
+}
+.gameZone{
+    height: 100%;
+    width: 100%;
+    background-color: azure;
+}
+.Allimages{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.choice{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border:5px solid transparent ;
+}
+.choice:hover{
+    border:5px solid black ;
+}
+.score-board{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.msg-container{
+    height: 100px;
+    width: 30%;
+    background-color: blueviolet;
+    text-align: center;
+    margin-left: 30%;
+    border-radius: 10px;
+    line-height: 80px;
+    font-size: xx-large;
+    font-weight: 500;
+}
+
+
